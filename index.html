@@ -76,6 +76,19 @@
     <div class="my-4 text-left">
       <h2>Publications</h2>
       <ul>
+        <li><b><a href='https://arxiv.org/abs/2606.01926'>Mitigating Bias in Locally Constrained Decoding via Tractable Proposals</a></b>
+          <p class='content'> Meihua Dang, Linxin Song, <strong>Honghua Zhang</strong>, Jieyu Zhao, Guy Van den Broeck, Stefano Ermon</p>
+            <em>ICML 2026</em>.
+          <br>
+          [<a href="#" onclick="$('#mitigating-bias-in_abstract').toggle();return false;">abstract</a>]
+          [<a href="files/mitigating-bias-in.pdf">pdf</a>]
+          <div id="mitigating-bias-in_abstract" class="abstract" style="display:none;">
+              <p>
+              Generations from large language models often fail to conform to desired constraints such as JSON schema. Existing locally constrained decoding (LCD) approaches enforce constraints by myopically masking out next tokens, resulting in biased sampling and degradation in performance. Recent work uses sequential Monte Carlo (SMC) methods to mitigate such biases, but designing effective proposal distributions or potential functions remains a key challenge. In this work, we propose a generic approach to construct proposals and potentials for SMC sampling from $p_{\mathrm{lm}}( \cdot \mid \mathrm{constraint})$. First, we show that constraints specified as finite automata can be tensorized for efficient execution on GPUs, which we use to construct globally constrained decoding (GCD) proposals. In addition, leveraging the fact that tensorized finite automata share the same circuit structure as hidden Markov models, we circuit-multiply them to obtain the probabilistic GCD (P-GCD) proposals encoding both logical and probabilistic information about the target distributions. We evaluate (P-)GCD on the tasks of function calling, keyword-based generation, and SQL generation. Experiments show that under the same SMC sampling setup, compared to LCD proposals, (P-)GCD converges faster to the target distribution with significantly fewer particles.
+              </div>
+          </p>
+        </li>
+
         <li><b><a href='https://arxiv.org/abs/2506.12383'>Scaling Probabilistic Circuits via Monarch Matrices</a></b>
           <p class='content'> <strong>Honghua Zhang*</strong>, Meihua Dang*, Benjie Wang*, Stefano Ermon, Nanyun Peng, Guy Van den Broeck</p>
             <em>ICML 2025</em>.
